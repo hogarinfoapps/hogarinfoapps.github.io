@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amigo de los Perros</title>
+<meta name="description" content="App para llevar las vacunas, la medicación, los documentos y las compras de tu perro en el móvil y en el PC.">
+<style>
+:root{--tinta:#22303d;--suave:#53636f;--marino:#2C3E50;--verde:#0d7562;--fondo:#eef3f2;--papel:#fff;--linea:#cfdad8;--cuero:#a8403a;--laton:#e6b84c;--laton2:#8a6312;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:1.0625rem/1.6 "Avenir Next","Segoe UI Variable Text","Segoe UI",Roboto,system-ui,sans-serif}
+.ancho{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--verde);text-underline-offset:.18em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--laton);outline-offset:3px;border-radius:3px}
+h1{font-size:clamp(2.1rem,8vw,3.3rem);line-height:1.08;letter-spacing:-.02em;margin:0 0 1rem;text-wrap:balance}
+h2{font-size:1.4rem;line-height:1.25;margin:2.6rem 0 .6rem;text-wrap:balance}
+p,ul,ol{margin:0 0 1rem}li{margin:.35rem 0}ul,ol{padding-left:1.25rem}
+.entrada{font-size:1.2rem;line-height:1.5;color:var(--suave);max-width:36rem}
+.collar{display:block;width:100%;height:210px;margin-bottom:.5rem}
+.hoja{background:var(--papel);border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:.4rem 0 2.2rem;margin-top:2.6rem}
+dl{margin:0}dl div{padding:1rem 0;border-bottom:1px solid var(--linea)}dl div:last-child{border:0}
+dt{font-weight:700;font-size:1.1rem}dd{margin:.15rem 0 0;color:var(--suave)}
+.tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:1rem}
+th,td{text-align:left;vertical-align:top;padding:.7rem .8rem .7rem 0;border-bottom:1px solid var(--linea)}
+header.sitio{padding:1.1rem 0}header.sitio a{font-weight:700;text-decoration:none;color:var(--marino)}
+footer{padding:2rem 0 3rem;color:var(--suave);font-size:.98rem}footer a{margin-right:1.1rem;display:inline-block;padding:.3rem 0}
+.boton{display:inline-block;background:var(--marino);color:#fff;text-decoration:none;font-weight:700;padding:.8rem 1.3rem;border-radius:.5rem}
+@media(min-width:42rem){dl div{display:grid;grid-template-columns:13rem 1fr;gap:1.2rem}dd{margin:0}}
+</style>
+</head>
+<body>
+<svg class="collar" viewBox="0 0 1200 210" preserveAspectRatio="xMidYMin slice" role="img" aria-label="Un collar de perro con su chapa">
+<path d="M-20 18 Q600 92 1220 18 L1220 58 Q600 132 -20 58Z" fill="#a8403a"/>
+<path d="M-20 26 Q600 100 1220 26M-20 50 Q600 124 1220 50" fill="none" stroke="#e9b9a9" stroke-width="2.5" stroke-dasharray="11 8"/>
+<circle cx="600" cy="112" r="13" fill="none" stroke="#9aa7ad" stroke-width="6"/>
+<circle cx="600" cy="164" r="42" fill="#e6b84c"/><circle cx="600" cy="164" r="36" fill="none" stroke="#8a6312" stroke-width="1.5"/>
+<circle cx="600" cy="130" r="5" fill="#eef3f2"/>
+<g fill="#8a6312"><ellipse cx="600" cy="177" rx="13" ry="10.5"/><ellipse cx="582" cy="163" rx="5" ry="7" transform="rotate(-24 582 163)"/><ellipse cx="593" cy="154" rx="5" ry="7.5" transform="rotate(-8 593 154)"/><ellipse cx="607" cy="154" rx="5" ry="7.5" transform="rotate(8 607 154)"/><ellipse cx="618" cy="163" rx="5" ry="7" transform="rotate(24 618 163)"/></g>
+</svg>
+<main>
+<div class="ancho">
+<h1>Todo lo de tu perro, en una sola app</h1>
+<p class="entrada">Amigo de los Perros guarda sus vacunas, su medicación, sus papeles y sus compras, y te avisa cuando toca algo. Para Android y Windows.</p>
+</div>
+<section class="hoja"><div class="ancho">
+<h2>Qué puedes hacer con ella</h2>
+<dl>
+<div><dt>Medicación</dt><dd>Apunta cada pastilla y sus horas. El móvil te avisa y tú marcas la toma cuando se la has dado.</dd></div>
+<div><dt>Agenda y salud</dt><dd>Vacunas, desparasitaciones, visitas al veterinario, duchas y cumpleaños.</dd></div>
+<div><dt>Documentos</dt><dd>La cartilla, los informes, las facturas y las fotos, ordenados en carpetas.</dd></div>
+<div><dt>Compras</dt><dd>El pienso y las chuches, con las raciones y cuánto queda.</dd></div>
+<div><dt>Mapa</dt><dd>Veterinarios, parques y sitios donde admiten perros.</dd></div>
+<div><dt>Chapa con QR</dt><dd>Si se pierde, quien lo encuentre puede ver los teléfonos que tú hayas puesto.</dd></div>
+</dl>
+</div></section>
+<div class="ancho">
+<h2>Tus datos son tuyos</h2>
+<p>La app funciona sin internet y guarda los datos en tu dispositivo. Si quieres, hace además una copia en tu propio Google Drive, en una carpeta llamada «Amigo de los Perros». Entrando con la misma cuenta en otro móvil o en el PC, la familia ve lo mismo.</p>
+<h2>Por qué pide permiso de Google Drive</h2>
+<p>Para guardar esa copia y pasarla a tus otros dispositivos. El permiso solo le deja ver y cambiar los archivos que crea la propia app. No puede ver el resto de tu Drive, y nosotros tampoco: tus datos no pasan por ningún servidor nuestro.</p>
+<p>También puedes usarla sin ninguna cuenta, guardando los datos solo en el dispositivo.</p>
+<p><a href="perros-privacidad.html">Lee la política de privacidad</a></p>
+</div>
+</main>
+<footer><div class="ancho">
+<p><a href="perros.html">Amigo de los Perros</a><a href="perros-privacidad.html">Política de privacidad</a><a href="perros-condiciones.html">Condiciones de uso</a><a href="index.html">Hogar Info Apps</a></p>
+<p>Contacto: <a href="mailto:hogarinfoapps@gmail.com">hogarinfoapps@gmail.com</a></p>
+</div></footer>
+</body>
+</html>
