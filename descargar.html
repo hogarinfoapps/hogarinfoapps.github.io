@@ -46,7 +46,10 @@
     <p class="pista" id="pista">Si no empieza sola, pulsa el botón de tu aparato.</p>
     <a class="btn btn-a" id="b-android" href="AmigoDeLosPerros.apk" download>📱 Descargar para Android</a>
     <a class="btn btn-w" id="b-windows" href="AmigoDeLosPerros-Windows.exe" download>💻 Descargar para Windows</a>
+    <button type="button" class="btn btn-w oculto" id="b-pc" style="width:100%;font-family:inherit;cursor:pointer;font-size:16px">💻 ¿También la quieres en el PC? Mándate el enlace</button>
   </div>
+
+  <p style="margin:0 0 14px;padding:12px 16px;border-left:4px solid #C9A24A;background:#FBF6EA;border-radius:0 12px 12px 0;font-size:15px">🐾 No la ha hecho una gran empresa: <b>la hizo una familia para cuidar de su perro.</b> La usamos cada día y ojalá os ayude tanto como a nosotros.</p>
 
   <div class="tarjeta" id="ayuda-android">
     <h2>📱 Instalar en Android</h2>
@@ -54,6 +57,7 @@
       <li>Cuando termine la descarga, abre el archivo <b>AmigoDeLosPerros.apk</b> (en la notificación o en <b>Descargas</b>).</li>
       <li>Si te pide permiso, pulsa <b>«Ajustes»</b> y activa <b>«Permitir de esta fuente»</b>. Vuelve atrás.</li>
       <li>Pulsa <b>«Instalar»</b>. Si Google avisa de que no conoce la app, pulsa <b>«Más detalles» → «Instalar de todas formas»</b>. Es normal en las apps que no vienen de la tienda.</li>
+      <li><b>Si ya la tenías</b>, pulsa «Actualizar»: se quedan todos tus datos.</li>
     </ol>
   </div>
 
@@ -63,6 +67,7 @@
       <li>Abre el archivo <b>AmigoDeLosPerros-Windows.exe</b> que se ha descargado.</li>
       <li>Si sale <b>«Windows protegió su PC»</b>, pulsa <b>«Más información»</b> y luego <b>«Ejecutar de todas formas»</b>. Es normal en los programas que no vienen de la tienda.</li>
       <li>Sigue los pasos del instalador.</li>
+      <li><b>Si ya la tenías</b> y es una versión nueva: instálala encima. Si te pregunta por desinstalar la anterior, <b>no marques «Eliminar los datos de aplicación»</b>, o se borran tus datos de ese PC.</li>
     </ol>
   </div>
 
@@ -85,6 +90,12 @@
   if (android) {
     ver('b-windows', false); ver('ayuda-windows', false);
     $('estado').textContent = '⬇️ Descargando la app para Android…';
+    ver('b-pc', true);
+    $('b-pc').onclick = async () => {
+      const url = 'https://hogarinfoapps.github.io/descargar', txt = 'Amigo de los Perros para el PC: abre este enlace en el ordenador y se descarga solo: ' + url;
+      try { if (navigator.share) { await navigator.share({ title: 'Amigo de los Perros para el PC', text: txt }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+      location.href = 'https://wa.me/?text=' + encodeURIComponent(txt);
+    };
     setTimeout(() => $('b-android').click(), 700);
   } else if (windows) {
     ver('b-android', false); ver('ayuda-android', false);
